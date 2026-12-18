@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
@@ -221,3 +222,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+=======
+# Виртуальное окружение
+.venv/
+
+# Папки сборки PyInstaller
+build/
+dist/
+
+# Скомпилированные файлы Python
+__pycache__/
+*.pyc
+
+# Файлы настроек IDE (если используете VS Code / PyCharm)
+.vscode/
+.idea/
+>>>>>>> 6e9f8ee (Initial commit)
